@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.11.30",
+ "lastUpdate": "2026.12.02",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2470,6 +2470,45 @@
    "date": "2026.11.24",
    "url": "http://www.china.org.cn/2026-11/24/content_118786692.shtml",
    "file": "docs/06/20261124_eroom-brief_china-cfa-red-print-youth-framework.pdf"
+  },
+  {
+   "cat": "01_선수_평가_체계",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.02",
+   "en": "Criterion-Related Validity of the Skills.Lab Arena as a Soccer-Specific Assessment of Technical, Motor, and Cognitive Performance in Elite Youth Soccer Players",
+   "ko": "엘리트 유소년 선수 대상 Skills.Lab Arena의 기술·운동·인지 수행 평가 준거 타당도",
+   "summary": "레흐 포즈난 Skills.Lab 연구진이 엘리트 유소년 남자 선수 32명(14~15세) 대상으로, 신규 테스트 배터리 Skills.Lab Arena 4개 과제(표적 패스·인지 패스·이동 표적 인지 패스·볼 민첩성)와 LSPT 비교 및 코치 평가 잠재력 상·하위 집단 구분. LSPT 기록과 중간~큰 상관(r=0.37~0.58), 고잠재력 집단이 대부분 과제에서 우수(d=0.84~1.23), 판별력 AUC 0.61~0.79. 다차원 인재 발굴의 보완 도구로서 예비적 타당성 근거 제시",
+   "source": "Journal of Human Kinetics",
+   "date": "2026.11.27",
+   "url": "https://doi.org/10.5114/jhk/240166",
+   "file": "docs/01/20261127_jhk_skills-lab-arena-validity-elite-youth.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.02",
+   "en": "Strength and Speed-Strength Qualities Underpinning Curve Sprint Performance: A Comparative Analysis in Junior Soccer Players",
+   "ko": "주니어 선수의 커브 스프린트 수행을 좌우하는 근력·스피드-근력 특성 비교",
+   "summary": "남자 주니어 선수 48명(평균 15.3세) 대상, 페널티 아크 커브 스프린트 17m 기록 기준 빠른·느린 집단 비교와 포스 플레이트 기반 CMJ·드롭 점프·IMTP 측정. 빠른 집단은 직선·커브 전 구간에서 더 빠르고 점프 높이(p<0.001)·반응근력지수(p=0.002, g=0.853)가 높았으나 최대 등척성·폭발적 근력 차이는 없음. 최대 등척성 근력보다 빠른 동적·반응 근력이 커브 스프린트 수행을 구분한다는 결론",
+   "source": "Journal of Human Kinetics",
+   "date": "2026.11.27",
+   "url": "https://doi.org/10.5114/jhk/222213",
+   "file": "docs/07/20261127_jhk_curve-sprint-strength-qualities-junior.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.02",
+   "en": "Comparative outcomes following virtual reality-assisted and traditional supplementary exercise programs and usual training on balance, sprint performance, and resting-state EEG in youth academy football players",
+   "ko": "유소년 아카데미 선수 대상 VR 보조 운동·전통 보조 운동·일반 훈련의 균형·스프린트·안정 시 뇌파 효과 비교",
+   "summary": "남자 유소년 아카데미 선수 39명(평균 18.38세, 집단별 13명)을 VR 보조 운동군(Meta Quest 3S)·전통 보조 운동군·일반 훈련군에 무작위 배정, 8주간 주 3회(총 24회) 보조 운동 실시. VR군은 양발·주발·비주발 균형에서 두 집단보다 유리한 결과를 보였으나 30m 스프린트는 사전·사후 변화 궤적 차이 미검출, 뇌파는 탐색적 차이만 확인. 두 운동 프로그램의 용량 미일치로 VR 고유 효과 분리는 불가하다는 한계 명시",
+   "source": "BMC Sports Science, Medicine and Rehabilitation",
+   "date": "2026.10.17",
+   "url": "https://doi.org/10.1186/s13102-026-02173-y",
+   "file": "docs/04/20261017_bmc-ssmr_vr-assisted-exercise-youth-academy.pdf"
   }
  ]
 }
