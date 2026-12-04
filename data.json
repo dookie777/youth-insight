@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.02",
+ "lastUpdate": "2026.12.04",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2509,6 +2509,32 @@
    "date": "2026.10.17",
    "url": "https://doi.org/10.1186/s13102-026-02173-y",
    "file": "docs/04/20261017_bmc-ssmr_vr-assisted-exercise-youth-academy.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.04",
+   "en": "Training load, autonomic recovery, and injury risk in youth football players: a longitudinal monitoring study using the acute:chronic workload ratio and heart rate variability",
+   "ko": "유소년 선수의 훈련 부하·자율신경 회복과 부상 위험: 급성:만성 부하 비율(ACWR)과 심박변이도를 활용한 종단 모니터링",
+   "summary": "중국 카스 소재 단일 아카데미 U15~U17 남자 선수 64명(평균 15.7세)을 2025~2026 시즌 36주간 추적해 sRPE 기반 ACWR과 기상 직후 심박변이도(lnRMSSD)를 측정하고 결장 부상과의 관계를 분석한 전향 연구. 9,953.4 노출시간 동안 결장 부상 55건(1,000시간당 5.53건)이 발생했고, 개인 내 ACWR 상승(OR 3.05)과 개인 기준 대비 lnRMSSD 1SD 하락(OR 1.65)이 부상을 예측했으며 ACWR 1.5 초과 구간은 0.8~1.3 구간 대비 OR 6.15. ACWR 효과의 27.8%를 lnRMSSD가 매개해 선수 개인 기준 대비 ACWR과 심박변이도를 함께 보는 주간 모니터링을 제시",
+   "source": "Frontiers in Physiology",
+   "date": "2026.12.1",
+   "url": "https://doi.org/10.3389/fphys.2026.2035007",
+   "file": "docs/04/20261201_frontiers_training-load-acwr-hrv-injury-youth-academy.pdf"
+  },
+  {
+   "cat": "05_선수_교육(지도)",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.04",
+   "en": "Coach leadership behavior and athlete engagement in Chinese youth footballers: the serial mediating roles of sport self-efficacy and psychological resilience",
+   "ko": "중국 유소년 선수의 지도자 리더십 행동과 선수 몰입: 스포츠 자기효능감·심리적 회복탄력성의 연쇄 매개",
+   "summary": "중국 13개 구·현급 팀 소속 국가 2급 이상 유소년 아카데미 선수 408명(남 257명, 여 151명)을 대상으로 지도자의 민주적·독재적 행동과 선수 몰입의 관계를 구조방정식으로 분석한 횡단 연구. 민주적 행동은 자기효능감(β=0.42)·회복탄력성(β=0.49)·몰입(β=0.22)과 정적, 독재적 행동은 세 변수 모두와 부적(β=−0.18, −0.16, −0.14) 관계. 자기효능감과 회복탄력성이 민주적 행동 총효과의 약 40%, 독재적 행동 총효과의 약 30%를 설명해 지도자의 의사결정 방식이 유소년 선수의 몰입 유지와 연관된다는 결론",
+   "source": "Frontiers in Psychology",
+   "date": "2026.12.2",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1999634",
+   "file": "docs/05/20261202_frontiers_coach-leadership-engagement-chinese-youth-footballers.pdf"
   }
  ]
 }
