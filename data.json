@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.04",
+ "lastUpdate": "2026.12.07",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2535,6 +2535,32 @@
    "date": "2026.12.2",
    "url": "https://doi.org/10.3389/fpsyg.2026.1999634",
    "file": "docs/05/20261202_frontiers_coach-leadership-engagement-chinese-youth-footballers.pdf"
+  },
+  {
+   "cat": "02_선수_발굴_체계",
+   "sub": "",
+   "type": "report",
+   "added": "2026.12.07",
+   "en": "The Development Paths of Players at the FIFA World Cup 2026",
+   "ko": "FIFA 월드컵 2026 출전 선수의 성장 경로 분석",
+   "summary": "FIFA 재능 육성 제도(TDS)팀과 CIES 풋볼 옵서버토리가 48개국 출전 선수 1,248명의 선수 특성·육성 환경·경력 경로를 분석한 공동 리포트. 육성 클럽(15~21세 3년 재적 기준)은 598곳이며 상위 50개 클럽이 27.2%를 배출했고, 첫 성인 클럽 출전 평균 18.6세·1부 리그 진입 19.5세·A대표 데뷔 22.6세, 78.1%가 U15~U23 청소년 대표 경험 보유. 1분기 출생 28.5%·4분기 출생 20.2%의 상대연령효과를 근거로 늦게 성장하는 선수 추적, 17~22세 성인 무대 전환 지원, 개인별 육성 계획(IDP) 활용을 제시",
+   "source": "FIFA·CIES Football Observatory",
+   "date": "2026.11.12",
+   "url": "https://www.cies.ch/research/news/news-detail/article/understanding-the-development-pathways-of-fifa-world-cup-2026-player",
+   "file": "docs/02/20261112_fifa-cies_development-paths-players-fifa-world-cup-2026.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.07",
+   "en": "Training Load Variables Associated with Session Rating of Perceived Exertion in Elite Youth Soccer Players",
+   "ko": "엘리트 유소년 선수의 세션 운동자각도(sRPE)와 관련된 훈련 부하 변수",
+   "summary": "이탈리아 엘리트 아카데미 U15~U19 선수 145명의 2시즌(2017–18, 2018–19) 훈련·경기 1,436회, 25,732건 기록을 GPS·심박계로 수집해 선형 혼합모형으로 sRPE 관련 변수를 분석한 연구. 총 이동거리·스프린트 거리·최대심박 70~85% 구간 시간 3개 변수가 선수 내 sRPE 분산을 각각 45.4%·24.8%·18.8% 줄였고, 모형 절편은 4개 연령 집단 간 차이 없음. 강도보다 활동량의 영향이 커 아카데미 훈련 설계와 세션 계획 도구 개발에 활용 가능하다는 결론(단일 아카데미 연관성 결과라는 한계 명시)",
+   "source": "Applied Sciences (MDPI)",
+   "date": "2026.12.4",
+   "url": "https://doi.org/10.3390/app162312042",
+   "file": "docs/04/20261204_applsci_training-load-variables-srpe-elite-youth.pdf"
   }
  ]
 }
