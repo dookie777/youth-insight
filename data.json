@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.07",
+ "lastUpdate": "2026.12.09",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2561,6 +2561,32 @@
    "date": "2026.12.4",
    "url": "https://doi.org/10.3390/app162312042",
    "file": "docs/04/20261204_applsci_training-load-variables-srpe-elite-youth.pdf"
+  },
+  {
+   "cat": "01_선수_평가_체계",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.09",
+   "en": "Co-creation of a shared mental model to identify and assess perceptual-cognitive skills in academy soccer",
+   "ko": "아카데미 지도자 공동 설계로 만든 지각·인지 기술 식별·평가 공유 정신 모델",
+   "summary": "잉글랜드 북부 EPPP 카테고리 3 아카데미의 전체 스태프 13명(아카데미 매니저·코칭 총괄·단계별 리드 코치·연령별 코치, 파운데이션~프로페셔널 디벨롭먼트 단계 포함)이 참여한 질적 사례 연구. 변형 월드카페·포커스그룹 워크숍·통합 인터뷰의 다단계 공동 설계로 지각·인지 기술(PCS) 식별·평가용 공유 정신 모델을 도출했고, 핵심 주제는 공통 언어·지식·이해, 현장 적용, 핵심 고려 사항, 연령·단계 적합성. 스캐닝 등 개념 정의를 스태프 간에 맞춰 아카데미 전반의 PCS 평가 의사결정 일관성을 높이는 실무 도구라는 결론",
+   "source": "International Journal of Sport and Exercise Psychology",
+   "date": "2026.12.1",
+   "url": "https://doi.org/10.1080/1612197X.2026.2757848",
+   "file": "docs/01/20261201_ijsep_shared-mental-model-perceptual-cognitive-skills-academy.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.09",
+   "en": "Training Load Monitoring and Specific Match Demands in U-15 Football Players: Using a 50-Hz GNSS Approach",
+   "ko": "U-15 선수의 훈련 부하 모니터링과 경기 요구: 50Hz GNSS 기반 분석",
+   "summary": "이탈리아 서브엘리트 U-15 남자 선수 12명(평균 14.58세)의 훈련 40회와 공식 경기 16회(70분)를 50Hz GNSS 장비로 측정해 훈련과 경기의 외적 부하를 비교한 연구. 시속 24km 초과 이동거리(r=0.84)와 11대11 훈련 경기 최고속도(r=0.83)가 경기 요구와 유의한 정적 상관을 보였고, 공식 경기는 총 이동거리·상대 강도·고속·스프린트 거리·최고속도에서 평균 훈련보다 높은 수치. 가속 횟수는 일반 훈련, 대사 파워는 11대11 훈련 경기가 공식 경기보다 높아 훈련 형식별로 경기 대비 부하 차이가 달라진다는 결론",
+   "source": "Journal of Functional Morphology and Kinesiology",
+   "date": "2026.12.8",
+   "url": "https://doi.org/10.3390/jfmk11040517",
+   "file": "docs/04/20261208_jfmk_training-load-match-demands-u15-gnss.pdf"
   }
  ]
 }
