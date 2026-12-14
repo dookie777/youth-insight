@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.09",
+ "lastUpdate": "2026.12.14",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2587,6 +2587,71 @@
    "date": "2026.12.8",
    "url": "https://doi.org/10.3390/jfmk11040517",
    "file": "docs/04/20261208_jfmk_training-load-match-demands-u15-gnss.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.14",
+   "en": "Physical Fitness Profiles Across School Stages in Korean Male Youth Soccer Players, with Young Adult Reference Groups: A Registry-Based Cross-Sectional Study",
+   "ko": "한국 남자 유소년 축구 선수의 학교 단계별 체력 프로파일: 강원 스포츠과학센터 측정 기록 분석",
+   "summary": "강원스포츠과학센터의 2022·2024·2025년 정기 체력 측정 기록 289건(초 110·중 59·고 72, 19~25세 36·26~30세 12)을 후향적으로 분석한 횡단 연구. 체지방·악력·배근력·점프·윗몸일으키기·좌전굴·사이드스텝 등 13개 항목 모두 집단 간 차이(보정 p<0.001)를 보였고, 절대 근력(η²=0.737~0.778)이 체중 대비 상대 근력(0.212~0.274)보다 단계 간 구분이 뚜렷함. 좌전굴 평균은 초 7.35cm·고 12.68cm였으나 성숙도 자료 부재 등으로 개인 발달 궤적이나 훈련 효과는 판단할 수 없다는 결론",
+   "source": "Children (MDPI)",
+   "date": "2026.11.14",
+   "url": "https://doi.org/10.3390/children13111588",
+   "file": "docs/07/20261114_children_physical-fitness-profiles-korean-youth-soccer-school-stages.pdf"
+  },
+  {
+   "cat": "01_선수_평가_체계",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.14",
+   "en": "Preliminary validation of the collective efficacy questionnaire for football among Chinese school football players",
+   "ko": "중국 학교 축구 선수 대상 축구 전용 집단 효능감 설문(CEQF) 예비 타당화",
+   "summary": "스포츠 집단 효능감 설문(CEQS)을 축구 전용 18문항·5요인(능력·노력·끈기·준비·단결) 도구(CEQF)로 개편하고, 예비조사 351명과 광저우·포산 지역 초·중·고·대학 학교 축구 선수 892명 자료로 심리측정 특성을 검증한 연구. 확인적 요인분석에서 5요인 상관 모형의 적합도가 기준을 충족했고 성별·교육 단계·축구 경력 집단 간 측정 동일성도 확인. 다만 일부 요인 간 상관이 높아 판별 타당도는 완전히 확립되지 않아 광범위한 적용 전 추가 정교화가 필요하다는 결론",
+   "source": "Frontiers in Psychology",
+   "date": "2026.12.11",
+   "url": "https://doi.org/10.3389/fpsyg.2026.1987656",
+   "file": "docs/01/20261211_fpsyg_collective-efficacy-questionnaire-chinese-school-football.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.14",
+   "en": "Exploring the degeneracy and creativity of passing behaviors from discrete passing variables in small-sided soccer games",
+   "ko": "소규모 경기 경기장 크기에 따른 패스 행동의 다양성·창의성 분석: U-19 선수 대상",
+   "summary": "생태 역학 관점에서 U-19 남자 선수 20명이 두 가지 크기의 경기장(35×20m, 25×15m)에서 소규모 경기 10회를 수행하며 패스 행동을 비교한 연구. 패스 횟수(p=0.433)와 패스 유창성(p=0.645)은 경기장 간 차이가 없었으나 넓은 경기장에서는 침투 패스가 많고(d=1.22), 좁은 경기장에서는 패스 행동의 다양성(p=0.028, d=1.50)과 독창적 패스가 더 많이 나타남. 패스 횟수만으로 패스 능력을 육성할 수 없으며 지도자가 패스 행동의 변동성·창의성을 고려해 훈련을 설계해야 한다는 결론",
+   "source": "PLOS One",
+   "date": "2026.11.19",
+   "url": "https://doi.org/10.1371/journal.pone.0351503",
+   "file": "docs/04/20261119_plosone_passing-degeneracy-creativity-small-sided-games-u19.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.14",
+   "en": "Changes in Jump Performance and Selected Sprint Force- and Power-Related Variables Associated with Bilateral Box-Jump Training in 11–12-Year-Old Male Soccer Players: A Pilot Study",
+   "ko": "11~12세 축구 선수의 8주 양발 박스 점프 훈련과 점프·스프린트 힘·파워 변화",
+   "summary": "멕시코 지역 유소년 리그 소속 11~12세 남자 선수 14명을 통제군과 양발 박스 점프 훈련군(주 2회·8주 추가 수행)으로 무작위 배정한 예비 연구. 참여율 94.6~96.4%, 부상 등 이상 사례 0건으로 실행 가능성을 확인했고, 훈련군에서 0~10m 스프린트 시간 2.9% 단축, 최대 수평 힘(F0) 13.7%·최대 파워(Pmax) 12.4% 증가가 나타남. 반동 점프 높이와 10m 이후 구간 스프린트 시간은 집단 간 차이가 없어 초기 가속 능력과의 관련 가능성을 시사하나 대규모 연구로 확인이 필요하다는 결론",
+   "source": "Applied Sciences (MDPI)",
+   "date": "2026.12.9",
+   "url": "https://doi.org/10.3390/app162412197",
+   "file": "docs/04/20261209_applsci_bilateral-box-jump-training-u12-soccer.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.14",
+   "en": "Sit-and-Reach Test Performance Across the Soccer Competitive Stages: Sex Differences and Implications for Injury Prevention",
+   "ko": "축구 경쟁 단계(U12~성인)별 좌전굴 검사 수행력과 성별 차이",
+   "summary": "U12·U15·U18·성인/프로 4단계 축구 선수 290명(남 215·여 75)의 좌전굴 검사(SRT) 결과를 성별·단계별로 비교한 횡단 통합 분석. 여자 선수가 U12(9.74 vs 0.16cm)·U15(13.86 vs 2.85cm)·U18(9.73 vs 4.34cm)에서 남자보다 유의하게 높았으나 성인/프로 단계에서는 차이가 유의하지 않았고(p=0.697) 성별×단계 상호작용도 유의함. 좌전굴 점수는 햄스트링 부상 예측 기준이 아니라 성별과 경쟁 단계 맥락에서 해석해야 한다는 결론",
+   "source": "Sports (MDPI)",
+   "date": "2026.12.8",
+   "url": "https://doi.org/10.3390/sports14120570",
+   "file": "docs/07/20261208_sports_sit-and-reach-soccer-competitive-stages-sex.pdf"
   }
  ]
 }
