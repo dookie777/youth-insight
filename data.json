@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.14",
+ "lastUpdate": "2026.12.16",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2652,6 +2652,32 @@
    "date": "2026.12.8",
    "url": "https://doi.org/10.3390/sports14120570",
    "file": "docs/07/20261208_sports_sit-and-reach-soccer-competitive-stages-sex.pdf"
+  },
+  {
+   "cat": "01_선수_평가_체계",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.16",
+   "en": "Embedded readiness indices and match outcome in youth football from U13 to U21: A reproducible re-evaluation and what the monitoring data can tell us",
+   "ko": "U13~U21 유소년 축구의 내장형 준비도 지표와 경기 결과: 재현 가능한 재평가와 모니터링 데이터의 의미",
+   "summary": "칠레 프로 아카데미 6개 연령 범주(U13~U21) 선수 146명·140경기·873건의 선수-경기 기록으로 MD-3 RPE 기반 체력 지수와 MD-1 PlayerLoad 기반 신선도 지수가 경기 승패와 관련되는지 후향 분석. 49개 모형 항 모두 유의한 연관이 없었고 준비도 지수 추가 시 예측력도 개선되지 않음. 외부 부하가 MD-3 RPE는 설명하지 못했으나(R²=-.04) MD-1 PlayerLoad는 크게 설명했고(R²=.65), 주간 CMJ 변화의 23%만 탐지 가능 변화 기준을 넘어 주간 준비도 신호로서 한계가 있다는 결론",
+   "source": "Journal of Human Sport and Exercise",
+   "date": "2026.11.24",
+   "url": "https://doi.org/10.55860/g4knrp32",
+   "file": "docs/01/20261124_jhse_readiness-indices-match-outcome-youth-u13-u21.pdf"
+  },
+  {
+   "cat": "02_선수_발굴_체계",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.16",
+   "en": "Diagnosing gaps in youth soccer talent identification: an integrated context, input, process, product and discrepancy evaluation in North Sumatra, Indonesia",
+   "ko": "유소년 축구 인재 발굴의 공백 진단: 인도네시아 북수마트라 프로그램의 CIPP·불일치 통합 평가",
+   "summary": "인도네시아 북수마트라 지역·국가 체육성과개발센터(SPOBDA/SPOBNAS) 유소년 축구 인재 발굴 프로그램을 CIPP 모형과 Provus 불일치 평가 모형으로 평가하고 국가 규정과 FIFA 인재 발굴 가이드를 기준으로 삼은 혼합 연구(핵심 정보제공자 4명, 재학 선수 20명 설문). 선수 평가는 85.6%로 매우 양호했으나 불일치 10건 중 정책·재정 불안정, 독립적 생체역학·경기분석 역량 부재, 체력 검사 비중 60%인 선발 체계에서 상대연령·성숙도 미고려 등 3건이 중대 불일치로 확인. 기술 평가 표준화, 선발 투명성, 성숙도 반영 기준, 진로 전환 지원 개선 필요성 제시",
+   "source": "Sportis. Scientific Journal of School Sport, Physical Education and Psychomotricity",
+   "date": "2026.12.1",
+   "url": "https://doi.org/10.55040/z1p1me09",
+   "file": "docs/02/20261201_sportis_talent-identification-cipp-evaluation-north-sumatra.pdf"
   }
  ]
 }
