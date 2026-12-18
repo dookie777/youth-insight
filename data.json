@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.16",
+ "lastUpdate": "2026.12.18",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2678,6 +2678,32 @@
    "date": "2026.12.1",
    "url": "https://doi.org/10.55040/z1p1me09",
    "file": "docs/02/20261201_sportis_talent-identification-cipp-evaluation-north-sumatra.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.18",
+   "en": "Latent profiles of perfectionism and athlete engagement in adolescent soccer players: the mediating role of coping",
+   "ko": "청소년 축구 선수의 완벽주의 잠재 프로파일과 운동 몰입: 대처 전략의 매개 역할",
+   "summary": "중국 허난성 학교·훈련기지 청소년 축구 선수 850명(남 442명, 여 408명, 평균 16.35세)을 잠재 프로파일 분석으로 저완벽주의(12%), 높은 개인 기준(34%), 중간 평가 염려(28%), 혼합 완벽주의(26%) 4개 유형으로 분류. 운동 몰입은 높은 개인 기준 유형이 가장 높고 중간 평가 염려 유형이 가장 낮았으며, 문제 중심·정서 중심 대처를 통한 정적 간접 연관과 회피 대처를 통한 부적 간접 연관 확인. 완벽주의 유형과 대처 성향을 함께 고려한 심리 지원 필요성 제시(횡단 연구로 인과 미확정)",
+   "source": "Frontiers in Psychology",
+   "date": "2026.12.16",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2055690",
+   "file": "docs/07/20261216_frontiers_perfectionism-profiles-athlete-engagement-adolescent-soccer.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.18",
+   "en": "The impact of biological maturation and football-specific training on physical fitness dimensions in adolescent players aged 13 to 18 years: a cross-sectional study",
+   "ko": "13~18세 청소년 축구 선수의 생물학적 성숙과 축구 특화 훈련이 체력 요인에 미치는 영향",
+   "summary": "포르투갈 지역 클럽 남자 선수 25명(U-15 11명, U-17 14명)을 Mirwald 공식 기반 PHV 단계(Pre·Circa·Post)로 분류하고 유산소 지구력, 하지 근력·파워, 가속·스피드, 민첩성, 유연성 5개 체력 요인 측정. U-17이 유산소 지구력·30m 스프린트·절대 파워에서 우세하고 Post-PHV 선수가 Pre-PHV 대비 빠르고 절대 파워가 높았으며, CMJ 높이와 30m 스프린트 기록 간 강한 부적 상관(r=-0.755) 확인. 가속·민첩성·유연성은 집단 간 차이 없음, 훈련 설계에 생활연령과 함께 성숙 단계 반영 필요성 제시",
+   "source": "Human Movement",
+   "date": "2026.12.2",
+   "url": "https://doi.org/10.5114/hm/242323",
+   "file": "docs/07/20261202_human-movement_biological-maturation-physical-fitness-adolescent-13-18.pdf"
   }
  ]
 }
