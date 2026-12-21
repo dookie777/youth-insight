@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.18",
+ "lastUpdate": "2026.12.21",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2704,6 +2704,32 @@
    "date": "2026.12.2",
    "url": "https://doi.org/10.5114/hm/242323",
    "file": "docs/07/20261202_human-movement_biological-maturation-physical-fitness-adolescent-13-18.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.21",
+   "en": "FIFA U-17-Weltmeisterschaft 2026™ zeigt fussballerische Fortschritte in allen Konföderationen: Technische Studiengruppe",
+   "ko": "FIFA U-17 월드컵 2026 기술연구그룹, 전 연맹 경기력 향상과 육성 구조 요건 제시",
+   "summary": "FIFA 기술연구그룹(TSG, 리드 파스칼 추베르뷜러·책임 아르센 벵거)이 카타르 U-17 월드컵 2026 48개 팀 전 104경기를 분석, 8강이 유럽·아시아·아프리카·남미 4개 대륙으로 구성되고 첫 출전 8개 팀 중 4개 팀(그리스·세르비아·모잠비크·도미니카공화국)이 토너먼트에 진출해 세계 유소년 축구 수준 향상으로 평가. 벵거는 이른 시기 대회 참가 기회 확대와 회원협회 기술 부서의 안정성·명확한 철학을, 카브레라는 4강 중 3개국(프랑스·스페인·이탈리아)의 성인 대표팀–U20·U17·U15 연계와 아카데미 운영을 강점으로 지목. 아도는 금전보다 출전 시간 기준의 클럽 선택 권고",
+   "source": "FIFA(국제축구연맹)",
+   "date": "2026.12.12",
+   "url": "https://inside.fifa.com/de/news/u17-weltmeisterschaft-2026-fussballerische-fortschritte-technische-studiengruppe",
+   "file": "docs/06/20261212_eroom-brief_fifa-u17-world-cup-2026-tsg-insights.pdf"
+  },
+  {
+   "cat": "05_선수_교육(지도)",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.21",
+   "en": "“The future of football depends on you”: Technical leaders complete key FIFA education course",
+   "ko": "FIFA 기술 리더십 디플로마 3기 수료, 회원협회 기술 리더 26명 배출",
+   "summary": "FIFA 기술 리더십 디플로마 3기 과정에서 기술 리더 26명(회원협회 22명, 대륙연맹 2명, FIFA 2명)이 스위스 취리히 FIFA 본부에서 수료. 2023년 브라질에서 출범한 기술 리더 대상 최초의 자격 과정으로 기술 리더십·고성과·지도자 교육·아마추어 축구·경영 5대 영역을 20개월간 온라인·현장 병행으로 이수하는 구조. 그래스루츠·유소년 프로그램·아카데미·연령별 대표팀을 담당하는 협회 기술 리더 육성으로 211개 회원협회의 수준 향상을 지향",
+   "source": "FIFA(국제축구연맹)",
+   "date": "2026.12.12",
+   "url": "https://inside.fifa.com/en/news/technical-leaders-complete-key-education-course",
+   "file": "docs/05/20261212_eroom-brief_fifa-technical-leadership-diploma.pdf"
   }
  ]
 }
