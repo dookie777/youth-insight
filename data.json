@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.21",
+ "lastUpdate": "2026.12.23",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2730,6 +2730,97 @@
    "date": "2026.12.12",
    "url": "https://inside.fifa.com/en/news/technical-leaders-complete-key-education-course",
    "file": "docs/05/20261212_eroom-brief_fifa-technical-leadership-diploma.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.23",
+   "en": "Injury surveillance in youth and non-professional association football: system architectures and operational gaps for injury prevention: a systematic review",
+   "ko": "유소년·비프로 축구의 부상 감시 체계: 구조와 운영 공백에 관한 체계적 고찰",
+   "summary": "5개 데이터베이스 10,402건을 선별해 724편, 569개 부상 감시 체계를 정리하고 이 중 223개를 22개 방법론 영역으로 평가. 임상의 주도 종단 감시가 40.4%로 최다였으며, 재활 노출을 완전 또는 부분 보고한 체계는 14.3%, 준비운동·경기 전후 노출은 18.4%, 재발은 47.5%에 그침. 부상·노출·참여·재활·복귀·재발을 연결하는 최소 데이터셋 후보를 제시하되 현장 실행 가능성과 측정 타당도의 전향적 검증이 필요하다고 결론",
+   "source": "Frontiers in Public Health",
+   "date": "2026.12.22",
+   "url": "https://doi.org/10.3389/fpubh.2026.2003154",
+   "file": "docs/07/20261222_frontiers_injury-surveillance-youth-non-professional-football.pdf"
+  },
+  {
+   "cat": "05_선수_교육(지도)",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.23",
+   "en": "Self-Reported Leadership Profiles of Coaches in a Professional Football Academy: A Pilot Case Study of GKS Katowice",
+   "ko": "프로 축구 아카데미 지도자의 자기보고 리더십 프로파일: GKS 카토비체 예비 사례 연구",
+   "summary": "폴란드 GKS 카토비체 아카데미 지도자 36명 중 18명이 응답한 29문항 리더십 설문 분석. 5점 만점 기준 긍정적 피드백 4.28, 지지 4.26, 훈련·지시 4.22, 민주 4.16으로 높고 권위 2.64로 뚜렷이 낮았으며, 권위적 행동만 UEFA 자격 등급과 정적 연관 확인. 스스로를 민주형으로 답한 지도자는 없어 자기 인식과 설문 결과의 일치도가 낮음, 소표본·일부 하위척도의 낮은 신뢰도로 탐색적 해석 필요",
+   "source": "Journal of Leadership in Sport and Management",
+   "date": "2026.12.14",
+   "url": "https://doi.org/10.66666/jlsm012",
+   "file": "docs/05/20261214_jlsm_coach-leadership-profiles-gks-katowice-academy.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.23",
+   "en": "Effect of game-based interactive training modules on passing accuracy in beginner soccer players aged 6-8 years",
+   "ko": "6~8세 축구 입문 선수의 게임 기반 훈련 모듈과 패스 정확도 효과",
+   "summary": "인도네시아 파당 지역 축구교실 6~8세 입문 선수 48명을 실험군·대조군 각 24명으로 무작위 배정해 6주간 주 3회 60분 훈련 비교. 게임 기반 모듈을 추가한 실험군의 패스 정확도는 88.75에서 94.58로, 기존 패스 훈련만 한 대조군은 87.96에서 88.79로 상승해 사후 점수에서 실험군 우위(p=.001) 확인. 단일 지역 표본과 검사 절차 보고의 한계로 추가 검증 필요",
+   "source": "Lentera Negeri",
+   "date": "2026.12.8",
+   "url": "https://doi.org/10.29210/993350",
+   "file": "docs/04/20261208_lentera-negeri_game-based-training-passing-accuracy-6-8-years.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.23",
+   "en": "Does an additional bodyweight strength and plyometric program improve countermovement jump outcomes in youth soccer players? A matched-group controlled study",
+   "ko": "유소년 축구 선수의 추가 맨몸 근력·플라이오메트릭 훈련과 점프 수행 효과",
+   "summary": "아카데미 남자 유소년 선수 20명(평균 14.8세)을 대상으로 주 3회 축구 훈련에 주 2회 30분 맨몸 근력·플라이오메트릭 훈련을 8주간 추가한 집단과 축구 훈련만 한 집단 비교. 반동 점프 높이가 추가 훈련군 33.98cm에서 36.58cm, 대조군 33.79cm에서 34.57cm로 변화해 평균 변화량 1.82cm 차이 확인. 비무작위 소표본의 예비 결과로 부상 위험이나 축구 특화 수행 향상까지는 미확인",
+   "source": "Sport, Exercise, and Injury",
+   "date": "2026.12.1",
+   "url": "https://doi.org/10.56003/sei.v2i2.755",
+   "file": "docs/04/20261201_sei_bodyweight-strength-plyometric-cmj-youth-soccer.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.23",
+   "en": "5th AFC Youth Conference concludes with focus on strengthening elite pathways",
+   "ko": "제5회 AFC 유스 컨퍼런스, 아시아 엘리트 유소년 육성 경로 강화 논의",
+   "summary": "기술 인력과 초청 인사 120명 이상이 참석한 이틀 일정의 회의에서 엘리트 육성 요인, 지도자 디플로마, 인공지능 활용과 유스 아카데미 네트워크 논의. 네트워크는 10월 출범해 11개 회원협회의 27개 아카데미가 첫 회의에 참여했으며, 엘리트 유스 스킴은 29개 회원협회로 운영되고 요르단이 11번째 3성 자격 획득. 선발 지역을 전국 8곳으로 넓힌 미얀마 아카데미와 18개 부문·3단계 구조의 중국 유소년 리그가 특별상 수상",
+   "source": "AFC(아시아축구연맹)",
+   "date": "2026.12.16",
+   "url": "https://www.the-afc.com/en/about_afc/technical/youth_development.html/news/5th-afc-youth-conference-concludes-with-focus-on-strengthening-elite-pathways",
+   "file": "docs/06/20261216_eroom-brief_afc-youth-conference-2026-elite-pathways.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.23",
+   "en": "Youth Football Framework is ‘making the game better’",
+   "ko": "북아일랜드 유소년 축구 프레임워크 2년, 연령 적합 경기 형식 적용률 92%",
+   "summary": "2024년 12월 도입된 유소년 축구 프레임워크의 2년 차 성과로 연령에 맞는 경기 형식으로 뛰는 선수 비율이 63%에서 92%로 상승. 경기·교육·환경·거버넌스 4대 축 아래 2026년 풀뿌리 지도자 과정 62회(1,314명)를 운영하고 클럽 챔피언 118명이 현장 적용 지원. 등록 유소년 선수는 45,070명이며 5년에 걸친 단계적 적용과 추가 투자 예정",
+   "source": "Irish FA(북아일랜드축구협회)",
+   "date": "2026.12.14",
+   "url": "https://www.irishfa.com/news/2026/december/youth-football-framework-is-making-the-game-better",
+   "file": "docs/06/20261214_eroom-brief_irish-fa-youth-football-framework.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.23",
+   "en": "Saudi Arabia launches football development program through 2042",
+   "ko": "사우디, 2042년까지 24개 과제의 축구 생태계 발전 프로그램 발표",
+   "summary": "사우디 체육부가 2034년과 2042년을 기점으로 하는 2단계 축구 발전 프로그램을 발표, 3대 축·6개 프로그램·24개 과제로 구성. 학교 리그 발전, 학교·지역사회 구장 확대, 아카데미 역량 향상, 전 연령대 통합 국가 방법론, 중앙집중형 선수 데이터 시스템 포함. 프로 진출 목표 인원과 전체 예산은 미공개",
+   "source": "Saudi Gazette·Asharq Al-Awsat·Inside World Football",
+   "date": "2026.12.9",
+   "url": "https://saudigazette.com.sa/article/666848/saudi-arabia/saudi-arabia-launches-football-development-program-through-2042",
+   "file": "docs/06/20261209_eroom-brief_saudi-football-ecosystem-program-2042.pdf"
   }
  ]
 }
