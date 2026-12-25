@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.23",
+ "lastUpdate": "2026.12.25",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -2821,6 +2821,71 @@
    "date": "2026.12.9",
    "url": "https://saudigazette.com.sa/article/666848/saudi-arabia/saudi-arabia-launches-football-development-program-through-2042",
    "file": "docs/06/20261209_eroom-brief_saudi-football-ecosystem-program-2042.pdf"
+  },
+  {
+   "cat": "03_아카데미_운영_사례",
+   "sub": "",
+   "type": "report",
+   "added": "2026.12.25",
+   "en": "Cuatro formas de hacer cantera: vía de entrada y ritmo de transición al primer equipo en 47 academias europeas",
+   "ko": "유럽 47개 아카데미의 유소년 선수 육성 경로 4가지 유형",
+   "summary": "유럽 47개 아카데미에서 1군에 데뷔한 자체 육성 선수 470명(구단당 10명)의 입단 연령과 데뷔 시점을 분석해 장기 육성, 조기 승격, 영입 후 안착, 영입 후 빠른 승격의 4개 유형 도출. 데뷔 연령은 리그 규모보다 국가별 차이가 뚜렷했으며 평균 데뷔 연령은 세르비아 17.6세, 스페인 19.2세. 구단 내 육성 기간과 이적료의 상관은 낮았고(ρ=0.09), 트랜스퍼마크트 자료에 기반한 연관 분석으로 인과관계는 미확인",
+   "source": "Zenodo(David Viejo Romero, Universidad Europea)",
+   "date": "2026.12.21",
+   "url": "https://doi.org/10.5281/zenodo.25501373",
+   "file": "docs/03/20261221_zenodo_four-academy-pathways-47-european-academies.pdf"
+  },
+  {
+   "cat": "05_선수_교육(지도)",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.25",
+   "en": "Coach development reform in the Football Association of Ireland: Implementing the UEFA Coaching Convention",
+   "ko": "아일랜드축구협회의 지도자 교육 개편과 UEFA 지도자 협약 이행 사례",
+   "summary": "아일랜드축구협회가 2020년 UEFA 지도자 협약을 국내 지도자 교육 체계에 적용한 과정을 정책 문서와 교육 피드백 자료로 분석한 사례 연구. 거버넌스 정합, 지도자 교육자 역량 강화, 전문성 기반 교육과정, 포용 경로의 4개 실행 축 도출. 여성 전용 과정의 UEFA 자격 취득자는 2017년 13명에서 2024년 249명으로 증가했으며, 국제 기준의 효과는 각국 조직 여건에 맞춘 이행 방식에 좌우된다고 결론",
+   "source": "Journal of Physical Education and Sport",
+   "date": "2026.11.30",
+   "url": "https://doi.org/10.7752/jpes.2026.10199",
+   "file": "docs/05/20261130_jpes_fai-coach-development-reform-uefa-coaching-convention.pdf"
+  },
+  {
+   "cat": "05_선수_교육(지도)",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.25",
+   "en": "Perceived teacher training gains among youth school football teachers: a configurational analysis based on fsQCA",
+   "ko": "중국 학교 축구 교사의 연수 성과 인식을 높이는 조건 조합",
+   "summary": "중국의 학교 축구 교사 국가 연수 참가자 459명의 설문을 퍼지셋 질적 비교 분석으로 검토. 높은 연수 성과 인식의 필요조건은 연수 요구(일관성 0.966)였으며, 성과가 높은 경로 4개와 낮은 경로 3개 확인. 높은 경로는 연수 요구와 참여 동기가 결합한 유형, 연수 요구와 환경 지원이 결합한 유형으로 구분되며 자기보고식 횡단 조사로 인과관계는 미확인",
+   "source": "Frontiers in Psychology",
+   "date": "2026.12.23",
+   "url": "https://doi.org/10.3389/fpsyg.2026.2006601",
+   "file": "docs/05/20261223_frontiers-psychology_youth-school-football-teacher-training-gains.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.25",
+   "en": "The Effect of Progressive and Non-progressive Volume-Based Plyometric Training on Performance in Pre-Adolescent Male Football Players",
+   "ko": "사춘기 이전 남자 축구 선수의 점진적·비점진적 플라이오메트릭 훈련 효과 비교",
+   "summary": "남자 유소년 선수 24명(평균 10.3세)을 세트 수를 늘린 점진 훈련군, 비점진 훈련군, 대조군에 8명씩 배정해 주 3회 6주간 비교. 점진 훈련군은 제자리멀리뛰기 8.4%, 수직 점프 25.6% 향상으로 유의한 변화를 보였으나 스프린트 향상은 미확인. 사후 측정의 집단 간 차이는 대부분 유의하지 않았으며 소표본과 사전 체격 차이로 해석에 주의 필요",
+   "source": "Pamukkale Journal of Sport Sciences",
+   "date": "2026.12.12",
+   "url": "https://doi.org/10.54141/psbd.1782943",
+   "file": "docs/04/20261212_psbd_progressive-plyometric-training-pre-adolescent-football.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.25",
+   "en": "FIFA publishes comprehensive Explanatory Notes on 2027 amendments to the RSTP",
+   "ko": "FIFA 2027 이적 규정, 18세 미만 선수 계약 조건부 최대 5년 허용",
+   "summary": "2027년 1월 1일 시행되는 FIFA 선수 지위·이적 규정의 공식 해설서로, 18세 미만 선수 계약은 최대 3년 원칙을 유지하되 20개월 또는 연속 2개 대회 기간 이상 등록된 구단에 한해 최대 5년 허용. 시즌당 신규 5건으로 제한하고 4년 차 급여 10% 이상 인상, 직전 연차 1군 10경기 이상 출전 시 4·5년 차 각 20% 인상 의무화. 아르헨티나 현지에서는 유망주 이탈 방지 효과와 장기 급여 부담이 함께 거론",
+   "source": "FIFA(국제축구연맹)·La Nación",
+   "date": "2026.12.22",
+   "url": "https://inside.fifa.com/news/comprehensive-explanatory-notes-2027-amendments-rstp",
+   "file": "docs/06/20261222_eroom-brief_fifa-rstp-2027-under-18-contracts.pdf"
   }
  ]
 }
