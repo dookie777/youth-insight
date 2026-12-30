@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.28",
+ "lastUpdate": "2026.12.30",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -3042,6 +3042,149 @@
    "date": "2026.12.16",
    "url": "https://ohio-soccer.org/news/u-s-soccer-announces-changes-to-coaching-education-pathway-for-2027/",
    "file": "docs/05/20261216_eroom-brief_us-soccer-coaching-pathway-2027.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "report",
+   "added": "2026.12.30",
+   "en": "AFC Elite-Youth Bulletin 2025/26",
+   "ko": "AFC 엘리트 유스 불러틴 2025/26: 아시아 엘리트 유소년 육성 현황",
+   "summary": "AFC 엘리트 유스 스킴 가입 협회가 29개로 확대된 현황과 2026년 10월 출범한 유스 아카데미 네트워크(11개 협회 27개 아카데미)를 정리한 34쪽 보고서. 홍콩·한국·사우디아라비아·우즈베키스탄의 육성 사례와 전북 현대·베트남 PVF 아카데미 운영 사례 수록. 사우디아라비아 연령별 리그는 2023/24 시즌 178개 팀에서 2024/25 시즌 488개 팀, 12,571명으로 확대",
+   "source": "AFC(아시아축구연맹)",
+   "date": "2026.12.17",
+   "url": "https://assets.the-afc.com/Corporate_Page/Technical/AFC-Elite-Youth-Bulletin-2025_2026.pdf",
+   "file": "docs/06/20261217_afc_elite-youth-bulletin-2025-26.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "report",
+   "added": "2026.12.30",
+   "en": "AFC Grassroots Review 2025/26",
+   "ko": "AFC 그래스루츠 리뷰 2025/26: 아시아 풀뿌리 축구 우수 사례",
+   "summary": "AFC 47개 회원협회 중 44개가 인증받은 그래스루츠 헌장 현황과 2025~2026년 회원협회 우수 사례를 정리한 59쪽 보고서. 2026년 AFC 그래스루츠 풋볼 데이에는 역대 최다인 45개 협회 참여. 인도 아카데미 인증제, UAE 아카데미 리그와 학부모 행동강령, 중국 아동 보호 교육, 태국 G 디플로마 등 수록",
+   "source": "AFC(아시아축구연맹)",
+   "date": "2026.12.17",
+   "url": "https://assets.the-afc.com/Corporate_Page/Technical/AFC-Grassroots-Review-2025_2026.pdf",
+   "file": "docs/06/20261217_afc_grassroots-review-2025-26.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.30",
+   "en": "Influence of Jumping Asymmetries and Bilateral Deficit on Physical Performance in Young Soccer Players",
+   "ko": "유소년 선수의 점프 비대칭과 양측성 결손이 신체 수행력에 미치는 영향",
+   "summary": "U-15~U-19 엘리트 남자 선수 132명을 대상으로 수직·수평 점프, 40m 스프린트, 방향 전환 능력을 측정. 수평 점프 좌우 대칭성이 높은 선수가 다방향 스프린트에서 우수(효과크기 0.58)했으며 수직 점프 대칭성에 따른 유의차는 미확인. 비대칭과 양측성 결손을 체력 검사 항목에 포함할 것을 제안",
+   "source": "Applied Sciences (MDPI)",
+   "date": "2026.12.26",
+   "url": "https://doi.org/10.3390/app0004676327",
+   "file": "docs/07/20261226_applsci_jumping-asymmetries-bilateral-deficit-young-soccer.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.30",
+   "en": "Match-induced neuromuscular fatigue in youth football players: A pre–post analysis",
+   "ko": "유소년 선수의 90분 모의 경기 전후 신경근 피로 분석",
+   "summary": "우크라이나 메탈리스트 1925 하르키우 소속 남자 유소년 선수 20명(평균 14.8세)의 90분 모의 경기 전후 근력을 비교. 최대 힘·토크·평균 힘·충격량이 5.02~14.35% 감소했으나 좌우 불균형의 집단 수준 변화는 유의하지 않음. 비대칭 지표와 함께 좌우 각각의 절대 근력을 추적할 필요성 제시",
+   "source": "Sport, Exercise, and Injury",
+   "date": "2026.12.26",
+   "url": "https://doi.org/10.56003/sei.v2i2.759",
+   "file": "docs/07/20261226_sei_match-induced-neuromuscular-fatigue-youth-football.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.30",
+   "en": "Acute Photobiomodulation Does Not Improve Performance but May Subtly Attenuate Performance Decline During Youth Soccer Small-Sided Games",
+   "ko": "유소년 소규모 게임에서 광생체조절 사전 적용의 효과 검증",
+   "summary": "유소년 선수 16명(평균 15.5세)이 광생체조절과 위약 조건에서 4대4 소규모 게임 4분 8회를 수행한 이중맹검 교차 연구. 총 이동거리(3,012m 대 3,002m), 속도 구간, 심박 반응에서 유의차 미확인. 수행력 저하율은 9.83%로 위약 13.22%보다 낮아 개인별 반응에 대한 추가 연구 필요성 제시",
+   "source": "Journal of Science in Sport and Exercise",
+   "date": "2026.12.4",
+   "url": "https://doi.org/10.1007/s42978-026-00407-6",
+   "file": "docs/04/20261204_jsse_photobiomodulation-youth-soccer-small-sided-games.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.30",
+   "en": "Analysis of Physical Characteristics, Anthropometric Factors, Nutritional Habits and Psychosocial Characteristics in Female Youth Soccer Players",
+   "ko": "여자 유소년 선수의 신체·심리사회적 특성과 생활 환경의 관계",
+   "summary": "콜롬비아 여자 유소년 선수 78명(평균 15.6세)의 체력, 신체 조성, 식습관, 심리사회적 특성을 횡단 분석. 거주 지역의 사회경제적 계층에 따라 근력·점프·감속 능력의 발현 양상이 상이. 선수의 생활 환경이 근력 특성에 유의한 영향을 미치고 식습관은 최대산소섭취량과 관련된 것으로 분석",
+   "source": "Cultura, Ciencia y Deporte",
+   "date": "2026.6.23",
+   "url": "https://doi.org/10.12800/ccd.v21i68.2360",
+   "file": "docs/07/20260623_ccd_female-youth-soccer-physical-psychosocial.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.30",
+   "en": "The Development of a Soccer Training Model for 13-Year-Olds Using the Long-Term Athlete Development",
+   "ko": "장기 선수 육성(LTAD) 기반 13세 축구 훈련 모델의 요구 분석",
+   "summary": "인도네시아 초등학교 체육 교사 35명을 대상으로 13세 선수 훈련 모델의 요구 사항을 조사. 필요한 훈련 요소는 기본 기술 88.6%, 체력 68.6%, 심리·동기 54.3% 순이며 28.6%는 13세에 적합한 LTAD 단계를 인지하지 못함. 주요 장애 요인은 재정 부족 77.1%, 시설 부족 54.3%",
+   "source": "Journal of Early Childhood Motor Development",
+   "date": "2026.12.30",
+   "url": "https://doi.org/10.83848/jecmd.v2i2.69",
+   "file": "docs/04/20261230_jecmd_soccer-training-model-13-year-olds-ltad.pdf"
+  },
+  {
+   "cat": "01_선수_평가_체계",
+   "sub": "",
+   "type": "paper",
+   "added": "2026.12.30",
+   "en": "Comparison of Physical and Physiological Performance Across Playing Positions in U19 Development League Soccer Players",
+   "ko": "U19 육성 리그 선수의 포지션별 체력·생리적 수행력 비교",
+   "summary": "U19 육성 리그 남자 선수 21명(수비·미드필드·공격 각 7명)의 스프린트, 민첩성, 요요 테스트, 무산소 파워를 비교. 전 항목에서 포지션 간 유의차 미확인. 단일 팀 소규모 표본으로 포지션 차이의 유무를 단정하기 어렵다는 한계 명시",
+   "source": "Journal of Sports for All and Recreation",
+   "date": "2026.12.30",
+   "url": "https://doi.org/10.56639/jsar.2082003",
+   "file": "docs/01/20261230_jsar_physical-performance-playing-positions-u19.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.30",
+   "en": "Jordan earns three-star AFC Elite Youth Scheme membership",
+   "ko": "요르단, AFC 엘리트 유스 스킴 3성 승급",
+   "summary": "요르단축구협회가 2026년 11월 7~10일 방문 평가 등을 거쳐 AFC 엘리트 유스 스킴의 11번째 3성 회원협회로 승급하고 국립아카데미는 2성 자격을 갱신. 전국 70개 프린스 알리 센터에서 2026년 선수 2,055명이 참여해 구단 아카데미와 대표팀으로 이어지는 경로 운영. 여자 센터는 2026년 9개에서 2027년 12개로 확대 계획",
+   "source": "AFC(아시아축구연맹)",
+   "date": "2026.12.14",
+   "url": "https://www.the-afc.com/en/about_afc/technical/youth_development.html/news/jordan-earns-three-star-afc-elite-youth-scheme-membership",
+   "file": "docs/06/20261214_eroom-brief_afc-elite-youth-scheme-jordan-three-star.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.30",
+   "en": "「この選手はDAZNで見たことがある」と早くも熱視線！ Jリーグが展開する独自の育成戦略…海外スカウトからU-21Jリーグへの“意外なリクエスト”も",
+   "ko": "J리그, 리그 주도 유소년 육성 시책 4개 축 공개",
+   "summary": "J리그가 2026년 12월 9일 대회 환경 보완, 구단 지원금, 선발 활동, 제도 정비로 구성된 육성 시책을 설명. 구단별 독자 활동에 비용의 50%, 최대 400만 엔을 보조. 2024년 시작한 선발 활동에는 60개 구단 중 약 50개 구단에서 약 200명이 참가했으며 2026년 브라질·독일·잉글랜드 원정 실시",
+   "source": "사커킹·스포츠호치·마스지마 미도리 「더 스타디움」",
+   "date": "2026.12.9",
+   "url": "https://news.yahoo.co.jp/articles/4ac52e3d37c6fcb15bcc25231aa26b8c3942e18e",
+   "file": "docs/06/20261209_eroom-brief_j-league-youth-development-measures.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2026.12.30",
+   "en": "Ged Roddy: Why England needs its own version of Germany’s Stützpunkte",
+   "ko": "EPPP 설계자 게드 로디, 잉글랜드판 거점훈련센터 도입 제언",
+   "summary": "EPPP를 설계한 게드 로디가 아카데미와 풀뿌리를 잇는 FA 카운티 육성센터 설립을 제안. 준거로 제시된 독일 슈튀츠풍크트는 350개에 조금 못 미치는 거점에서 U12~U15 선수 약 14,000명에게 주 1회 무료 추가 훈련 제공. 카테고리 3 구단의 영구 훈련장을 거점으로 활용해 늦게 성장하는 선수의 기회를 넓히는 구상",
+   "source": "Training Ground Guru",
+   "date": "2026.11.19",
+   "url": "https://trainingground.guru/ged-roddy-why-england-needs-its-own-version-of-germanys-stutzpunkte/",
+   "file": "docs/06/20261119_eroom-brief_roddy-england-stutzpunkte-bridge.pdf"
   }
  ]
 }
