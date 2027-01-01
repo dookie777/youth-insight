@@ -1,5 +1,5 @@
 {
- "lastUpdate": "2026.12.30",
+ "lastUpdate": "2027.01.01",
  "items": [
   {
    "cat": "01_선수_평가_체계",
@@ -3185,6 +3185,136 @@
    "date": "2026.11.19",
    "url": "https://trainingground.guru/ged-roddy-why-england-needs-its-own-version-of-germanys-stutzpunkte/",
    "file": "docs/06/20261119_eroom-brief_roddy-england-stutzpunkte-bridge.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "Knowledge and Attitudes Towards Sport-Related Concussions Among Male Adolescent Football Academy Players in Saudi Arabia: A Cross-Sectional Study",
+   "ko": "사우디아라비아 유소년 아카데미 선수의 뇌진탕 지식과 태도",
+   "summary": "사우디아라비아 축구 아카데미 남자 선수 151명(평균 14.8세)의 뇌진탕 지식과 태도를 설문으로 횡단 분석. 지식 점수는 25점 만점에 평균 14.46점, 태도 점수는 75점 만점에 평균 53.37점이며 두통(88.7%)에 비해 졸림(23.2%)의 증상 인지율이 저조. 선수·지도자·학부모 대상의 연령별 뇌진탕 교육 도입 필요성 제시",
+   "source": "Healthcare (MDPI)",
+   "date": "2026.12.27",
+   "url": "https://doi.org/10.3390/healthcare0004734427",
+   "file": "docs/07/20261227_healthcare_concussion-knowledge-attitudes-football-academy-saudi.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "Effects of an eight-week small-sided games intervention on neurocognitive performance in adolescent football players",
+   "ko": "경기장 크기를 달리한 8주 게임 훈련이 U17·U18 선수의 반응 수행에 미치는 영향",
+   "summary": "남자 U17·U18 선수 30명을 소형(30×40m)과 대형(60×80m) 경기장 집단으로 나누어 동일 규칙의 8대7 게임을 8주간 주 3회 실시. 선택 반응 시간은 소형 집단이 1,129ms에서 917ms로 줄어 대형 집단(1,101ms에서 1,053ms)보다 감소 폭이 크고, 단순·변별 반응 시간의 집단 간 변화 차이는 미확인. 실제 경기 의사결정으로 일반화하기 어렵다는 한계 명시",
+   "source": "Turkish Journal of Kinesiology",
+   "date": "2026.12.30",
+   "url": "https://doi.org/10.31459/turkjkin.2002358",
+   "file": "docs/04/20261230_turkjkin_small-sided-games-neurocognitive-adolescent-football.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "The Effect of Resistance Band Training on Certain Soccer Technical Skills in Soccer Players Aged 16-18",
+   "ko": "16~18세 선수의 8주 저항 밴드 훈련과 기술 수행 변화",
+   "summary": "16~18세 남자 아마추어 선수 20명을 두 집단으로 무작위 배정하고 실험 집단에 8주간 저항 밴드 훈련을 추가. 사후 비교에서 패스 정확도, 슈팅 정확도, 드리블, 비주발 슈팅 속도는 집단 간 유의차가 있었으나 주발 슈팅 속도는 유의차 미확인. 집단당 10명의 소규모 표본과 추적 조사 부재를 한계로 명시",
+   "source": "Turkish Journal of Sport and Exercise",
+   "date": "2026.12.31",
+   "url": "https://doi.org/10.15314/tsed.2022650",
+   "file": "docs/04/20261231_tsed_resistance-band-training-technical-skills-16-18.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "Effects of an Eight-Week Tabata Training Program on Selected Motor Skills in Male Soccer Players Aged 16–18 Years",
+   "ko": "16~18세 선수의 8주 타바타 훈련과 운동 능력 변화",
+   "summary": "16~18세 남자 아마추어 선수 16명을 타바타 집단과 대조 집단(각 8명)으로 나누어 프리시즌 훈련에 주 2회 맨몸 타바타를 8주간 추가. 타바타 집단은 제자리멀리뛰기 4.9%, 민첩성 3.1%, 20m 스프린트 2.9% 향상으로 대조 집단(1.0%, 0.8%, 0.3%)을 상회. 단일 구단의 소규모 표본으로 일반화에 한계",
+   "source": "Journal of Sports for All and Recreation",
+   "date": "2026.12.30",
+   "url": "https://doi.org/10.56639/jsar.2070323",
+   "file": "docs/04/20261230_jsar_eight-week-tabata-training-soccer-16-18.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "A Methodological Model for Improving the Technical Proficiency of 7-8-Year-Old Soccer Players",
+   "ko": "7~8세 선수의 기술 숙련도 향상을 위한 훈련 모델",
+   "summary": "선행 연구와 AFC·FIFA 자료를 분석해 7~8세 입문 단계의 기술 훈련 모델을 설계. 볼 컨트롤·드리블·패스·리시브·슈팅 훈련, 60분 세션 구조, 8주 주제 편성, 관찰 지표로 구성하고 2대2·3대3 게임과 짧은 영상 피드백을 결합. 현장 적용 검증을 거치지 않은 이론 모델로 효과 평가는 후속 과제",
+   "source": "Trends in Physical Education and Sport",
+   "date": "2026.12.30",
+   "url": "https://doi.org/10.31489/3081-0531/2026-4-6/19-27",
+   "file": "docs/04/20261230_tpes_technical-proficiency-model-7-8-year-old.pdf"
+  },
+  {
+   "cat": "04_훈련_방법",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "Development of a modified football-based small-sided games training model for early childhood: content validity, practicality, and implementation fidelity",
+   "ko": "5~6세 유아용 변형 소규모 게임 훈련 모델 개발",
+   "summary": "5~6세 유아를 위한 축구 기반 소규모 게임 훈련 모델을 개발하고 전문가 5명, 지도자·교사 15명, 아동 30명을 대상으로 적용 가능성을 평가. 내용 타당도(Aiken’s V) 평균 0.873, 실용성 85.07%이며 15회 세션에서 부상 없이 전 절차를 이행. 기본 운동 기능 향상 효과는 후속 검증 과제로 제시",
+   "source": "Edu Sportivo: Indonesian Journal of Physical Education",
+   "date": "2026.12.31",
+   "url": "https://doi.org/10.25299/esijope.2026.vol7(3).30062",
+   "file": "docs/04/20261231_esijope_modified-small-sided-games-model-early-childhood.pdf"
+  },
+  {
+   "cat": "05_선수_교육(지도)",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "Modelos pedagógicos en la iniciación deportiva: Un análisis de la enseñanza-aprendizaje del fútbol base en el municipio de Tuluá",
+   "ko": "콜롬비아 툴루아 유소년 축구 교실의 지도 모델 분석",
+   "summary": "콜롬비아 툴루아의 유소년 축구 교실 20곳을 설문으로 분석. 95%가 기술 중심의 분석적 지도 모델을 사용하고 지도 방식은 직접 지시 55%, 과제 부여 40% 순. 기술을 경기 상황과 분리해 가르치는 경향을 지적하고 지각과 의사결정을 자극하는 이해 중심 지도로의 전환 필요성 제시",
+   "source": "Revista Boletín Redipe",
+   "date": "2026.12.1",
+   "url": "https://doi.org/10.36260/69rmee37",
+   "file": "docs/05/20261201_redipe_modelos-pedagogicos-futbol-base-tulua.pdf"
+  },
+  {
+   "cat": "07_선수_성장·발달",
+   "sub": "",
+   "type": "paper",
+   "added": "2027.01.01",
+   "en": "The Effect of Shared Leadership Among Young Soccer Players on Their Team Loyalty: The Case of Konya",
+   "ko": "유소년 선수의 공유 리더십과 선수 헌신의 관계",
+   "summary": "튀르키예 코니아 지역 구단 아카데미의 14~18세 남자 선수 301명을 설문 조사하고 구조방정식으로 분석. 선수가 인식한 공유 리더십은 선수 헌신과 유의한 정적 관계(β=.25)를 보이며 두 변수 모두 높은 수준으로 확인. 의사결정 참여와 책임 분담, 팀 내 소통을 늘리는 지도 활동을 권고",
+   "source": "Turkish Journal of Sport and Exercise",
+   "date": "2026.12.31",
+   "url": "https://doi.org/10.15314/tsed.2061766",
+   "file": "docs/07/20261231_tsed_shared-leadership-team-loyalty-young-soccer-players.pdf"
+  },
+  {
+   "cat": "06_육성_정책·제도",
+   "sub": "",
+   "type": "news",
+   "added": "2027.01.01",
+   "en": "SV Werder Bremen und 1. FC Nürnberg erstmals als DFB-Talentförderzentrum weiblich zertifiziert",
+   "ko": "DFB, 여자 유소년 육성센터 인증 13개 구단으로 확대",
+   "summary": "DFB가 2026년 12월 21일 베르더 브레멘과 1. FC 뉘른베르크를 여자 재능육성센터로 처음 인증. 2026/27 시즌 인증 구단은 육성센터 6개와 재능육성센터 7개 등 총 13개로 2025년 첫 인증 6개에서 확대. 스포츠·축구 교육, 환경 관리, 인프라, 경영, 인력의 5개 영역을 평가",
+   "source": "DFB(독일축구연맹)",
+   "date": "2026.12.21",
+   "url": "https://www.dfb.de/news/sv-werder-bremen-und-1-fc-nuernberg-erstmals-als-dfb-talentfoerderzentrum-weiblich-zertifiziert-1/",
+   "file": "docs/06/20261221_eroom-brief_dfb-female-talent-centres-bremen-nuernberg.pdf"
+  },
+  {
+   "cat": "03_아카데미_운영_사례",
+   "sub": "",
+   "type": "news",
+   "added": "2027.01.01",
+   "en": "AFC launches Youth Academy Network to strengthen elite player development",
+   "ko": "AFC, 아시아 27개 아카데미가 참여하는 유스 아카데미 네트워크 출범",
+   "summary": "AFC가 엘리트 유소년 아카데미 간 협력과 지식 교류를 위한 네트워크를 출범하고 11개 회원협회의 국가·구단 아카데미 27곳과 첫 화상 회의를 개최. 출전 기회 확대, 발굴 체계 고도화, 스포츠과학 투자, 전문 지도자 배치를 핵심 원칙으로 논의. 국립·지역 아카데미 3곳이 함께 인증받은 우즈베키스탄 사례 수록",
+   "source": "AFC(아시아축구연맹)",
+   "date": "2026.10.28",
+   "url": "https://www.the-afc.com/en/about_afc/technical/youth_development.html/news/afc-launches-youth-academy-network-to-strengthen-elite-player-development",
+   "file": "docs/03/20261028_eroom-brief_afc-youth-academy-network-launch.pdf"
   }
  ]
 }
